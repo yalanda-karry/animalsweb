@@ -10,12 +10,12 @@ public class DBUtil {
 	private static String DRIVER = "com.mysql.cj.jdbc.Driver";
 	private static String URL = "jdbc:mysql://localhost:3306/animal?serverTimezone=UTC&useUnicode=true&characterEncoding=UTF-8";
 	private static String USERNAME = "root";
-	private static String PASSWORD = "Why080610";
+	private static String PASSWORD = "822037";
 	static {
 		try {
 			Class.forName(DRIVER);
 		} catch (ClassNotFoundException e) {
-			throw new RuntimeException("MySQL«˝∂Øº”‘ÿ ß∞‹", e);
+			throw new RuntimeException("MySQLÈ©±Âä®Âä†ËΩΩÂ§±Ë¥•", e);
 		}
 	}
 	public static Connection getConnection() throws SQLException {
@@ -27,7 +27,7 @@ public class DBUtil {
 			if (stmt != null) stmt.close();
 			if (conn != null) conn.close();
 		} catch (SQLException e) {
-			throw new RuntimeException("◊ ‘¥πÿ±’ ß∞‹", e);
+			throw new RuntimeException("ËµÑÊ∫êÂÖ≥Èó≠Â§±Ë¥•", e);
 		}
 	}
 	public static List<Map<String, Object>> executeQuery(String sql, String[] params) {
@@ -53,7 +53,7 @@ public class DBUtil {
 				resultList.add(row);
 			}
 		} catch (SQLException e) {
-			throw new RuntimeException("≤È—Ø÷¥–– ß∞‹£∫" + sql, e);
+			throw new RuntimeException("Êü•ËØ¢ÊâßË°åÂ§±Ë¥•Ôºö" + sql, e);
 		} finally {
 			close(conn, pstmt, rs);
 		}
@@ -70,7 +70,7 @@ public class DBUtil {
 			setParameters(pstmt, params);
 			rowsAffected = pstmt.executeUpdate();
 		} catch (SQLException e) {
-			throw new RuntimeException("∏¸–¬÷¥–– ß∞‹£∫" + sql, e);
+			throw new RuntimeException("Êõ¥Êñ∞ÊâßË°åÂ§±Ë¥•Ôºö" + sql, e);
 		} finally {
 			close(conn, pstmt, null);
 		}
