@@ -1,0 +1,893 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    background-image: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    color: #2b6cb0;
+    text-align: center;
+    margin: 30px 0;
+    font-size: 2.2em;
+    letter-spacing: 1px;
+    position: relative;
+}
+
+.page-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #2563eb;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.page-title-section p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+/* 头部样式 */
+.site-header {
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #2b6cb0;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.logo i {
+    margin-right: 10px;
+    font-size: 1.8em;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.main-nav li {
+    margin: 0 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.main-nav a i {
+    margin-right: 6px;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #2563eb;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+}
+
+.cart-icon {
+    position: relative;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.cart-icon i {
+    font-size: 1.5em;
+    margin-right: 5px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background-color: #ef4444;
+    color: white;
+    font-size: 0.8em;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 动物展示页面样式 */
+.slider-container {
+    position: relative;
+    overflow: hidden;
+    margin: 30px 0;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.slider-wrapper {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.card-group {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    min-width: 100%;
+    justify-content: center;
+}
+
+.animal-card {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.animal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.animal-name {
+    color: #1a365d;
+    font-size: 1.3em;
+    margin-bottom: 8px;
+}
+
+.animal-info {
+    color: #4b5563;
+    font-size: 0.9em;
+    line-height: 1.5;
+}
+
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 1.2em;
+    color: #2563eb;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}
+
+.slider-btn:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.page-btn {
+    background: #e5e7eb;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    color: #374151;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.page-btn.active {
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+}
+
+.page-btn:hover:not(.active) {
+    background: #d1d5db;
+}
+
+/* 门票页面样式 */
+.ticket-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.ticket-card {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    background: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.ticket-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.ticket-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.ticket-card:hover .ticket-img {
+    transform: scale(1.05);
+}
+
+.ticket-details {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket-type {
+    color: #1a365d;
+    font-size: 1.3em;
+    margin-bottom: 8px;
+}
+
+.ticket-price {
+    font-weight: bold;
+    color: #2563eb;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.ticket-price .unit {
+    font-weight: normal;
+    color: #64748b;
+    font-size: 0.9em;
+}
+
+.ticket-description {
+    color: #4b5563;
+    font-size: 0.9em;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.ticket-includes {
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.ticket-includes h4 {
+    color: #334155;
+    margin-bottom: 8px;
+    font-size: 1em;
+}
+
+.ticket-includes ul {
+    list-style: none;
+    font-size: 0.9em;
+    color: #64748b;
+}
+
+.ticket-includes li {
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.ticket-includes i {
+    color: #10b981;
+    margin-right: 5px;
+    font-size: 0.8em;
+}
+
+.ticket-validity {
+    font-size: 0.85em;
+    color: #64748b;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.ticket-validity i {
+    margin-right: 5px;
+}
+
+.ticket-action {
+    padding: 0 15px 15px;
+}
+
+.add-to-cart-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-selector label {
+    color: #475569;
+    font-size: 0.9em;
+}
+
+.quantity-selector input {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.add-to-cart-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.add-to-cart-btn.added {
+    background-color: #10b981;
+}
+
+.ticket-info-section {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+}
+
+.ticket-info-section h2 {
+    color: #1e40af;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.info-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.info-card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #dbeafe;
+    color: #2563eb;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    flex-shrink: 0;
+}
+
+.info-content h3 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.info-content p {
+    color: #64748b;
+    font-size: 0.9em;
+}
+
+/* 购物车页面样式 */
+.cart-container {
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.empty-cart p {
+    color: #64748b;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+.empty-cart a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.empty-cart a:hover {
+    background-color: #1d4ed8;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.cart-table th, .cart-table td {
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    text-align: left;
+}
+
+.cart-table th {
+    background-color: #f8fafc;
+    color: #334155;
+    font-weight: 600;
+}
+
+.cart-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.cart-table input[name="quantity"] {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.cart-table button {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cart-table button:hover {
+    background-color: #dc2626;
+}
+
+.cart-table tfoot td {
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.cart-actions button {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.cart-actions button:hover {
+    background-color: #dc2626;
+}
+
+.continue-shopping {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.continue-shopping:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+.checkout-btn {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background-color: #059669;
+    transform: translateY(-2px);
+}
+
+/* 结账页面样式 */
+.checkout-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.order-summary {
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.order-summary h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.order-summary table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.order-summary tr {
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.order-summary td {
+    padding: 10px 0;
+    color: #475569;
+}
+
+.order-summary td:last-child {
+    text-align: right;
+    font-weight: 500;
+}
+
+.total-row {
+    font-weight: bold;
+    color: #1e3a8a !important;
+    font-size: 1.1em;
+}
+
+.payment-form {
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.payment-form h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.payment-options {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.payment-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.pay-btn {
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.pay-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* 订单成功页面样式 */
+.success-container {
+    background-color: white;
+    border-radius: 15px;
+    padding: 50px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    margin: 50px auto;
+    max-width: 600px;
+}
+
+.success-message h1 {
+    color: #10b981;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.success-message p {
+    color: #475569;
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.home-btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.home-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* 页脚样式 */
+.site-footer {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 50px 0 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    color: #bfdbfe;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background-color: #2563eb;
+}
+
+.footer-section p {
+    color: #cbd5e1;
+    margin-bottom: 10px;
+    font-size: 0.95em;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section li {
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+    color: #bfdbfe;
+    padding-left: 5px;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #3b82f6;
+    color: #94a3b8;
+    font-size: 0.9em;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-nav li {
+        margin: 5px 10px;
+    }
+
+    .card-group {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .animal-card, .ticket-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .cart-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cart-actions button, .continue-shopping, .checkout-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+    
